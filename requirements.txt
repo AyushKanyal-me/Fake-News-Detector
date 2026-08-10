@@ -1,4 +1,4 @@
-scikit-learn>=1.4
+scikit-learn==1.8.0
 pandas
 numpy
 nltk
@@ -7,6 +7,7 @@ seaborn
 joblib
 requests
 fastapi
+httpx
 uvicorn
 pydantic
 mlflow

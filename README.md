@@ -1,12 +1,12 @@
-# 🚀 End-to-End Misinformation Classification Pipeline
+# End-to-End Misinformation Classification Pipeline
 
 A modular Machine Learning system that classifies news articles as **Real** or **Fake**, built to demonstrate end-to-end ML Engineering — from data ingestion and model training to experiment tracking, API serving, and containerized deployment.
 
-**🔗 [Live Demo on Hugging Face Spaces](https://huggingface.co/spaces/AyushKanyal/Missinformation-Classifier)**
+** [Live Demo on Hugging Face Spaces](https://huggingface.co/spaces/AyushKanyal/Missinformation-Classifier)**
 
 ---
 
-## 📈 Key Results
+##  Key Results
 
 | Metric | Score |
 |--------|-------|
@@ -17,7 +17,7 @@ A modular Machine Learning system that classifies news articles as **Real** or *
 | **Dataset** | WELFake — 72,134 articles ([Zenodo](https://zenodo.org/record/4561253)) |
 | **Best Model** | TF-IDF (50K features) + HistGradientBoosting |
 
-## ✨ Features
+##  Features
 
 - **Model Comparison Pipeline:** Trains and evaluates 5 classical ML models (Logistic Regression, Naive Bayes, Linear SVM, Random Forest, Gradient Boosting) and selects the best performer automatically.
 - **Hugging Face Embeddings:** Includes an alternative pipeline using `all-MiniLM-L6-v2` SentenceTransformer embeddings for semantic text representation.
@@ -26,7 +26,7 @@ A modular Machine Learning system that classifies news articles as **Real** or *
 - **Docker Containerization:** Single-command deployment via Docker.
 - **CI/CD:** GitHub Actions workflow for automated testing on every push.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Component | Technology |
 |-----------|-----------|
@@ -38,7 +38,7 @@ A modular Machine Learning system that classifies news articles as **Real** or *
 | **Data & NLP** | Pandas, NumPy, NLTK |
 | **Testing & CI** | Pytest, GitHub Actions |
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 ┌──────────────────┐       HTTP POST        ┌──────────────────────┐
@@ -50,13 +50,13 @@ A modular Machine Learning system that classifies news articles as **Real** or *
                                             └──────────────────────┘
 ```
 
-## 📸 Evaluation Visuals
+##  Evaluation Visuals
 
 | Confusion Matrix | ROC Curve |
 | :---: | :---: |
 | <img src="reports/confusion_matrix.png" width="400"/> | <img src="reports/roc_curve.png" width="400"/> |
 
-## 💻 How to Run Locally
+##  How to Run Locally
 
 ### 1. Clone & Install
 ```bash
@@ -87,14 +87,14 @@ python main.py --step api
 ```
 Visit `http://localhost:8000/docs` for the interactive Swagger UI.
 
-## 🐳 Docker
+##  Docker
 
 ```bash
 docker build -t misinformation-classifier .
 docker run -p 8000:8000 misinformation-classifier
 ```
 
-## ⚠️ Limitations & Known Issues
+##  Limitations & Known Issues
 
 This model was trained on the **WELFake dataset**, which merges articles from Kaggle, McIntire, Reuters, and BuzzFeed Political (published pre-2020). As a result:
 
@@ -104,7 +104,7 @@ This model was trained on the **WELFake dataset**, which merges articles from Ka
 
 **Potential improvements:** Fine-tuning a pre-trained language model (e.g., BERT, RoBERTa) on a more diverse, up-to-date dataset would significantly improve generalization to unseen news sources.
 
-## 📊 Models Evaluated
+##  Models Evaluated
 
 | Model | Accuracy | F1 (Macro) |
 |-------|----------|------------|

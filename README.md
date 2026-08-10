@@ -13,7 +13,6 @@ A modular Machine Learning system that classifies news articles as **Real** or *
 | **Accuracy** | 97.1% |
 | **F1-Score (Macro)** | 97.1% |
 | **AUC-ROC** | 99.5% |
-| **Inference Latency** | <40ms per article |
 | **Dataset** | WELFake — 72,134 articles ([Zenodo](https://zenodo.org/record/4561253)) |
 | **Best Model** | TF-IDF (50K features) + HistGradientBoosting |
 

@@ -97,6 +97,7 @@ async def predict(request: PredictRequest):
     pipeline = ml_models["pipeline"]
     
     # Predict
+    prediction = pipeline.predict([request.text])[0]
     try:
         # WELFake dataset: label 0 = Real, label 1 = Fake
         label = "Fake" if prediction == 1 else "Real"
